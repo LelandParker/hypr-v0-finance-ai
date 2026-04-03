@@ -9,7 +9,7 @@
     "test": "pnpm -r --filter='./packages/*' run test"
   },
   "devDependencies": {
-    "pnpm": "^8.0.0"
+    "pnpm": "^10.28.2"
   },
   "workspaces": [
     "packages/*"
